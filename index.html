@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Diego Hernandez — biomechanics researcher, engineer, and advocate for accessible technology.">
+  <meta name="theme-color" content="#73000a">
+  <title>Diego Hernandez | About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home">Diego <span>Hernandez</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about" class="current">About</a>
+        <a href="#research">Projects</a>
+        <a href="#outreach">Outreach</a>
+        <a href="#cv" class="cv-nav">CV</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">ENGINEERING &nbsp;·&nbsp; BIOMECHANICS</p>
+        <h1>Diego<br>Hernandez<span>.</span></h1>
+        <p class="role">Postbaccalaureate Research Scholar<br><span>University of Kansas</span></p>
+        <p class="hero-description">I am interested in using our understanding of human movement to develop technologies 
+          that help people move more naturally and independently.</p>
+        <div class="hero-links">
+          <a class="button primary" href="#research">Explore my Projects</a>
+          <a class="button outline" href="#cv">Curriculum vitae</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <!-- Replace this placeholder with <img src="images/headshot.jpg" alt="Diego Hernandez"> -->
+        <div class="portrait-placeholder" aria-label="Professional headshot placeholder">
+          <img src="images/Portrait.jpg">
+        </div>
+      </figure>
+    </section>
+    <section id="about" class="about-section">
+      <div class="wrap about-grid">
+        <div class="section-intro"><p class="eyebrow">ABOUT ME</p><h2>Engineering with<br>a purpose.</h2></div>
+        <div class="about-copy">
+          <p>I am a first-generation college graduate with a B.S. in Engineering from Elon University. 
+            I chose to pursue an engineering career becaause I knew I wanted to help people with disabilities,
+            but the question I initially asked myself was how would I do it. Through my undergraduate research,
+            I saw the potential of assistive technology to make a real difference in people's lives. This has 
+            prompted me to continue this kind of work throughout my career, but now, with a stronger focus in biomechanics.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap journey" aria-labelledby="journey-title">
+      <div class="section-heading"><div><p class="eyebrow">BACKGROUND</p><h2 id="journey-title">My journey</h2></div></div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-date">2022–2026</div>
+          <div class="timeline-content">
+            <p class="institution">ELON UNIVERSITY</p>
+            <h3>B.S. in Engineering</h3>
+            <p>My first encounter with assistive technology came from the course: Design for Service where my research project 
+              focused on designing a customized ankle-foot orthosis carried into my independent research as part of the Honors Program.
+              During this time, I co-founded a Tikkun Olam Makers (TOM) chapter, and we held our first event called Go Baby Go.
+            </p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">2026–Present</div>
+          <div class="timeline-content">
+            <p class="institution">UNIVERSITY OF KANSAS</p>
+            <h3>NIH PREP Scholar</h3>
+            <p>In the Human Motion Control Laboratory, I am currently serving as a Graduate Research Assistant. 
+              My main projects include working on a preliminary circuit setup for an electrical stimulation device 
+              and a small medical device assisting physical therapists to know how much force they apply to patient's 
+              lower back when applying manual therapy.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="research" class="research-section">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">SELECTED WORK (FLIP FOR IMAGES)</p><h2>Projects</h2></div></div>
+        <div class="research-grid">
+        <div class="photo-flip">
+          <div class="photo-flip-inner">
+            <article class="research-card photo-flip-front">
+              <p class="institution">ASSISTIVE TECHNOLOGY</p>
+              <h3>Customized Hinged Ankle-Foot Orthosis</h3>
+              <p>I designed a hinged AFO in Fusion 360 using 12 measurements collected from the patient to create
+                the calf shell and footplate, while the hinge was repurposed from an off-the-shelf knee brace.</p>
+              <p class="card-meta">Honors research · Elon University</p>
+            </article>
+            <div class="photo-flip-back" aria-hidden="true">
+              <img src="images/afoProject.jpeg"
+                alt="Customized ankle-foot orthosis">
+            </div>
+          </div>
+          <button class="photo-flip-button"
+            type="button"
+            aria-label="Show AFO project photos"
+            aria-pressed="false">
+          </button>
+        </div>
+        <div class="photo-flip">
+          <div class="photo-flip-inner">
+            <article class="research-card photo-flip-front">
+              <p class="institution">REHABILITATION ENGINEERING</p>
+              <h3>Electrical stimulation for motor function</h3>
+              <p>I developed and evaluated a 7555 timer circuit with potential applications in neuromuscular stimulation to help
+                restore the ability for people to grasp objects.</p>
+              <p class="card-meta">Human Motion Control Laboratory · KU</p>
+            </article>
+            <div class="photo-flip-back" aria-hidden="true">
+              <img src="images/electricalStimulation.png"
+                alt="Electrical stimulation device prototype">
+            </div>
+          </div>
+          <button class="photo-flip-button"
+            type="button"
+            aria-label="Show electrical stimulation project photos"
+            aria-pressed="false">
+          </button>
+        </div>
+        <div class="photo-flip">
+          <div class="photo-flip-inner">
+            <article class="research-card photo-flip-front">
+              <p class="institution">COMPUTATIONAL BIOMECHANICS</p>
+              <h3>Musculoskeletal modeling</h3>
+              <p>Using MuJoCo simulation I have begun to develop skills in computational modeling to 
+                understand how human movement can be impacted by prosthetics. I developed a digital twin
+                of an existing prosthetic and integrated it into a musculoskeletal model.</p>
+              <p class="card-meta">Volunteer research · NC State University</p>
+            </article>
+            <div class="photo-flip-back" aria-hidden="true">
+              <img src="images/musculoskeletalModeling2.png"
+                alt="Musculoskeletal modeling software interface">
+            </div>
+          </div>
+          <button class="photo-flip-button"
+            type="button"
+            aria-label="Show musculoskeletal modeling project photos"
+            aria-pressed="false">
+          </button>
+        </div>
+        <div class="photo-flip">
+          <div class="photo-flip-inner">
+            <article class="research-card photo-flip-front">
+              <p class="institution">ASSISTIVE TECHNOLOGY</p>
+              <h3>Driving Hand Controller</h3>
+              <p>In a collaborative effort, I designed parts of a hand control device for paraplegic individuals with poor dexterity,
+                 so that with a push or pull movement, they could safely operate a vehicle.</p>
+              <p class="card-meta">Senior Capstone Project · Elon University</p>
+            </article>
+            <div class="photo-flip-back" aria-hidden="true">
+              <img src="images/handControl.png"
+                alt="Driving hand control device prototype">
+            </div>
+          </div>
+          <button class="photo-flip-button"
+            type="button"
+            aria-label="Show driving hand control project photos"
+            aria-pressed="false">
+          </button>
+        </div>
+        <div class="photo-flip">
+          <div class="photo-flip-inner">
+            <article class="research-card photo-flip-front">
+              <p class="institution">ROBOTICS</p>
+              <h3>Arctos Robotic Arm</h3>
+              <p>Constructed a 6 DOF robotic arm capable of performing the precise movements to 
+                collect and place objects in a designated area.</p>
+              <p class="card-meta">Robotics Final Project · Elon University</p>
+            </article>
+            <div class="photo-flip-back" aria-hidden="true">
+              <img src="images/arctos-robotic-arm.jpg"
+                alt="Arctos robotic arm prototype">
+            </div>
+          </div>
+          <button class="photo-flip-button"
+            type="button"
+            aria-label="Show arctos robotic arm project photos"
+            aria-pressed="false">
+          </button>
+        </div>
+        <div class="photo-flip">
+          <div class="photo-flip-inner">
+            <article class="research-card photo-flip-front">
+              <p class="institution">ASSISTIVE TECHNOLOGY</p>
+              <h3>Knee Brace</h3>
+              <p>Replicated the design of a knee brace with updated measurements and added a patella guard 
+                that could keep the knee in place and prevent it from hyperextending.</p>
+              <p class="card-meta">Independent Research · Elon University</p>
+            </article>
+            <div class="photo-flip-back" aria-hidden="true">
+              <img src="images/kneeBrace.JPG"
+                alt="Knee brace prototype">
+            </div>
+          </div>
+          <button class="photo-flip-button"
+            type="button"
+            aria-label="Show knee brace project photos"
+            aria-pressed="false">
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="outreach" class="wrap outreach-section">
+      <div class="section-intro"><p class="eyebrow">COMMUNITY & EDUCATION</p><h2>Outreach</h2><p>Helping others discover what engineering can do.</p>     
+        <img src="images/GoBabyGo.jpeg"
+         alt="Go Baby Go Event" class="outreach-image">
+      </div>
+      <div class="outreach-list">
+        <article><h3>TOM</h3><p>Our first event was called Go Baby Go where we modified ride on cars for children with disabilities, making them more accessible for them to use independently.
+          To learn more about this event, read this Elon News Network <a href="https://www.elonnewsnetwork.com/article/2026/04/elon-university-go-baby-go-modify-cars-for-children-with-mobility-challenges" target="_blank" 
+          rel="noopener noreferrer">article</a>.</p>
+          <br>
+          <p> As part of the TOM chapter, I have also published all the documentation for my hinged AFO project including bill of materials, CAD files, and assembly instructions on the TOM website. 
+            You can view the project <a href="https://tomglobal.org/project/affordable-hinged-ankle-foot-orthosis-6a0f30744275ea0013c4d6d9" target="_blank" rel="noopener noreferrer">here</a>. It is currently at 36 downloads
+            and I would love to see this work keep growing!</p></article>
+        <article><h3>Engineering education</h3><p>I am preparing to present circuit skills that complement physics coursework at the Kansas CTE Conference in February to help students become better prepared for an engineering career.</p></article>
+      </div>
+    </section>
+    <section id="cv" class="cv-section">
+      <div class="wrap cv-grid">
+        <div><p class="eyebrow">ACADEMIC BACKGROUND</p><h2>Curriculum vitae<p>Resume</p></h2></div>
+        <div>
+          <dl class="cv-list">
+            <div><dt>NIH PREP Scholar</dt><dd>University of Kansas · 2026–Present</dd></div>
+            <div><dt>B.S. Engineering, Biomedical Concentration</dt><dd>Elon University · 2026</dd></div>
+            <a class="button white" href="Documents/AcademicResume.pdf" target="_blank" rel="noopener noreferrer">View Resume (PDF)</a>
+            <a class="button white" href="Documents/AcademicCV.pdf" target="_blank" rel="noopener noreferrer">View CV (PDF)</a>
+          </dl>              
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+
+        <div class="footer-left">
+            <strong>Human Motion Control Lab</strong>
+            <p>University of Kansas · Lawrence, KS</p>
+            <a href="mailto:d_hernandez@ku.edu">
+                d_hernandez@ku.edu
+            </a>
+        </div>
+
+        <div class="footer-right">
+            <p>© 2026 Diego Hernandez</p>
+            <a href="#home">Back to top ↑</a>
+        </div>
+
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
